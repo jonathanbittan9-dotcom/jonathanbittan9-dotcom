@@ -10,6 +10,6 @@
 ### I work on discord bots, websites and AI.
 ### (hoping to work with c to contribute the Linux open source project in the future :D)
 ### Also here you will found the way I learn coding.
-### I would love to hear an advice from a professional coders!
+### I would love to hear an advice from a professional SW engineers!
 ### You can dm me on discord for bussiness and help!
 ### linux56727292</h1>
