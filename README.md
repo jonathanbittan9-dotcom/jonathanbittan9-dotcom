@@ -3,10 +3,10 @@
 ### Tech stack
 
 
-**os**
+**OS**
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp&theme=dark"><img src="https://imgs.search.brave.com/6V7b7x4u98-2lbJMfXtxfWTmImMYEmSRfGW97bLnxIE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iLzMvMzUvVHV4/LnN2Zy8yNTBweC1U/dXguc3ZnLnBuZz91/dG1fc291cmNlPWVu/Lndpa2lwZWRpYS5v/cmcmdXRtX2NhbXBh/aWduPXBhcnNlciZ1/dG1fY29udGVudD10/aHVtYm5haWw" width="48" title="Linux" alt="Linux"></picture>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" title="Linux" alt="Linux">
 </p>
 
 
