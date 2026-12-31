@@ -1,4 +1,4 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/itayB/itayB/master/waving.gif" width="40px">, I'm Itay Bittan</h1>
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/itayB/itayB/master/waving.gif" width="40px">, I'm Linux</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/-555555?style=for-the-badge&logo=github&logoColor=white" alt=""><img src="https://komarev.com/ghpvc/?username=itayb&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views">
