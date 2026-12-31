@@ -41,17 +41,8 @@
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi&theme=dark"><img src="https://skillicons.dev/icons?i=fastapi&theme=light" width="48" title="FastAPI" alt="FastAPI"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs&theme=light" width="48" title="Node.js" alt="Node.js"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark"><img src="https://skillicons.dev/icons?i=react&theme=light" width="48" title="React" alt="React"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="icons/celery-dark.svg"><img src="icons/celery-light.svg" width="48" title="Celery" alt="Celery"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="icons/airflow-dark.svg"><img src="icons/airflow-light.svg" width="48" title="Airflow" alt="Airflow"></picture>
 </p>
 
-**Observability**
-
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=grafana&theme=dark"><img src="https://skillicons.dev/icons?i=grafana&theme=light" width="48" title="Grafana" alt="Grafana"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=prometheus&theme=dark"><img src="https://skillicons.dev/icons?i=prometheus&theme=light" width="48" title="Prometheus" alt="Prometheus"></picture>
-</p>
 
 ### GitHub activity
