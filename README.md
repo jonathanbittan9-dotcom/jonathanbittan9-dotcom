@@ -29,10 +29,7 @@
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redis&theme=dark"><img src="https://skillicons.dev/icons?i=redis&theme=light" width="48" title="Redis" alt="Redis"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=elasticsearch&theme=dark"><img src="https://skillicons.dev/icons?i=elasticsearch&theme=light" width="48" title="Elasticsearch" alt="Elasticsearch"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kafka&theme=dark"><img src="https://skillicons.dev/icons?i=kafka&theme=light" width="48" title="Kafka" alt="Kafka"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark"><img src="https://skillicons.dev/icons?i=postgres&theme=light" width="48" title="PostgreSQL" alt="PostgreSQL"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rabbitmq&theme=dark"><img src="https://skillicons.dev/icons?i=rabbitmq&theme=light" width="48" title="RabbitMQ" alt="RabbitMQ"></picture>
 </p>
 
 **Frameworks**
