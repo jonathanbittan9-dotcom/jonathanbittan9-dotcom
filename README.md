@@ -3,13 +3,9 @@
 ### Tech stack
 
 
-**AI**
-
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="icons/claude-dark.svg"><img src="icons/claude-light.svg" width="48" title="Claude Code" alt="Claude Code"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="icons/langfuse-dark.svg"><img src="icons/langfuse-light.svg" width="48" title="Langfuse" alt="Langfuse"></picture>
+**os**
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp&theme=dark"><img src="https://imgs.search.brave.com/6V7b7x4u98-2lbJMfXtxfWTmImMYEmSRfGW97bLnxIE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iLzMvMzUvVHV4/LnN2Zy8yNTBweC1U/dXguc3ZnLnBuZz91/dG1fc291cmNlPWVu/Lndpa2lwZWRpYS5v/cmcmdXRtX2NhbXBh/aWduPXBhcnNlciZ1/dG1fY29udGVudD10/aHVtYm5haWw" width="48" title="Linux" alt="Linux"></picture>
 </p>
-
 **Languages**
 
 <p>
