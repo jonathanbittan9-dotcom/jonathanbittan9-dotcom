@@ -25,7 +25,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gcp&theme=dark"><img src="https://skillicons.dev/icons?i=gcp&theme=light" width="48" title="Google Cloud" alt="Google Cloud"></picture>
 </p>
 
-**Databases & Messaging**
+**Databases**
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redis&theme=dark"><img src="https://skillicons.dev/icons?i=redis&theme=light" width="48" title="Redis" alt="Redis"></picture>
